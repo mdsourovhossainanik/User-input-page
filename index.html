@@ -1,0 +1,90 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:ghostwhite;
+        }
+        nav a{
+            text-decoration: none;
+            color: black;
+             
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+        }
+        nav a:hover{
+            color: rgb(126, 117, 117);
+        }
+        .nav-bar{
+            display: flex;
+            gap: 20px;
+             
+        }
+        .title{
+            text-align: center;
+        }
+        .login-form-container{
+           display: flex;
+            justify-content: center;
+            hight: 100vh;
+            margin-top: 50px;
+        }
+
+        .login-form{
+            display: flex;
+            flex-direction: column;
+            
+            width: 30%;
+              
+        }
+        .login-form input{
+            margin-top: 20px;
+            padding: 5px;
+            border-radius: 20px;
+        }
+        .submit{
+            background-color: black;
+            color:  white;
+            border: none;
+            width: 25%;
+            align-self: center;
+            
+        }
+        .submit:hover{
+            background-color: rgb(126, 117, 117);
+            color: black;
+            border: 1px solid black;
+        }
+        
+    </style>
+ </head>
+ <body>
+    <nav>
+        <div class="nav-bar">
+        <a " href="">Home</a>
+        <a href="">Blog</a>
+        <a href="">contact</a>
+        </div>
+        <a href="">Login</a>
+    </nav>
+    <section class="login-form-container">
+        <form class="login-form">
+            <h3 class="title">Please Login</h3>
+            <input type="text" placeholder="username" required>
+            <input type="password" placeholder="password"required>
+            <input class="submit" type="submit" value="Login" required>
+    </form>
+
+    </section>
+
+    
+
+
+ </body>
+ </html>
